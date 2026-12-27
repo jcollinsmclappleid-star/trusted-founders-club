@@ -115,14 +115,28 @@ export default function HomePage() {
           </p>
           <ServicePaths />
           <ul className="trust-line">
-            <li>Psychotherapist and counsellor</li>
+            <li>
+              <a href="#about">
+                <span>Psychotherapist and counsellor</span>
+              </a>
+            </li>
             <li>
               <a
                 href="https://www.bacp.co.uk/therapists/384871/dermot-cox/great-missenden-hp16?search=Dermot%20cox"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                BACP registered member 384871
+                <img
+                  className="trust-logo trust-logo-bacp"
+                  src="/media/bacp-mark.png"
+                  alt=""
+                  width={378}
+                  height={138}
+                />
+                <span>
+                  BACP registered member 384871
+                  <span className="sr-only"> (opens in a new tab)</span>
+                </span>
               </a>
             </li>
             <li>
@@ -131,11 +145,29 @@ export default function HomePage() {
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                UKCP registered member
+                <img
+                  className="trust-logo trust-logo-ukcp"
+                  src="/media/ukcp-mark.svg"
+                  alt=""
+                  width={420}
+                  height={186}
+                />
+                <span>
+                  UKCP registered member
+                  <span className="sr-only"> (opens in a new tab)</span>
+                </span>
               </a>
             </li>
-            <li>Re-Vision diplomas</li>
-            <li>In person in Little Hampden</li>
+            <li>
+              <a href="#experience">
+                <span>Re-Vision diplomas</span>
+              </a>
+            </li>
+            <li>
+              <a href="#in-person">
+                <span>In person in Little Hampden</span>
+              </a>
+            </li>
           </ul>
         </section>
       </div>
@@ -148,8 +180,9 @@ export default function HomePage() {
                 src="/media/garden-room.jpg"
                 alt="The timber garden consulting room, with a green roof, among trees and fallen leaves"
                 fill
-                sizes="(min-width: 900px) 56vw, 100vw"
-                className="object-cover object-center"
+                sizes="(min-width: 1024px) 800px, 100vw"
+                className="object-cover object-[center_42%]"
+                quality={90}
               />
               <figcaption>Little Hampden</figcaption>
             </figure>
@@ -172,54 +205,15 @@ export default function HomePage() {
               </a>
               .
             </p>
+            <p className="mt-4 text-lg leading-relaxed">
+              About 5 minutes by taxi from Great Missenden station on the Chiltern line, which is
+              about 50 minutes from Marylebone. The postcode is HP16 9PS.
+            </p>
             <ul className="area-towns" aria-label="Places nearby">
               {localPlaces.map((place) => (
                 <li key={place}>{place}</li>
               ))}
             </ul>
-            <div className="garden-safe">
-              <h3 className="subhead">A safe space</h3>
-              <p>
-                The work needs a safe space: somewhere you can discover how you really feel, without
-                being judged, and where each person’s perspective can be held with equal care.
-              </p>
-            </div>
-            <ol className="garden-path">
-              <li>
-                <img
-                  className="line-mark"
-                  src="/media/marks/room.png"
-                  alt=""
-                  width={256}
-                  height={256}
-                />
-                <span>The room</span>
-                A timber room in the garden, with a green roof, looking out over fields and woods.
-              </li>
-              <li>
-                <img
-                  className="line-mark"
-                  src="/media/marks/outside.png"
-                  alt=""
-                  width={256}
-                  height={256}
-                />
-                <span>Outside</span>
-                We can also have outdoor sessions in the countryside near my home.
-              </li>
-              <li>
-                <img
-                  className="line-mark"
-                  src="/media/marks/journey.png"
-                  alt=""
-                  width={256}
-                  height={256}
-                />
-                <span>The journey</span>
-                About 5 minutes by taxi from Great Missenden station on the Chiltern line, which is
-                about 50 minutes from Marylebone. The postcode is HP16 9PS.
-              </li>
-            </ol>
             <p className="mt-6 text-lg">
               <a className="text-link" href="#contact" data-enquiry="general">
                 Arrange a free first conversation
