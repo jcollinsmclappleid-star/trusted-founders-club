@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, Crimson_Text, Julius_Sans_One } from "next/font/google";
 import { SiteShell } from "@/components/site-shell";
 import { areaServed, buckinghamshireAnswer } from "@/lib/areas";
-import { indexingAllowed, requestHost } from "@/lib/indexing";
+import { requestHost } from "@/lib/indexing";
 import { previewRobots, siteConfig } from "@/lib/site";
 import "./globals.css";
 
@@ -30,25 +30,18 @@ const julius = Julius_Sans_One({
 
 export async function generateMetadata(): Promise<Metadata> {
   const host = await requestHost();
-  const indexable = await indexingAllowed();
-  const metadataBase = indexable
-    ? siteConfig.url
-    : host
-      ? `https://${host}`
-      : "http://localhost";
+  const metadataBase = host ? `https://${host}` : "http://localhost";
 
   return {
     metadataBase: new URL(metadataBase),
     title: {
-      default: "Dermot Cox Counselling | Little Hampden, near Great Missenden",
-      template: "%s | Dermot Cox Counselling",
+      default: "Test site Couns | Little Hampden, near Great Missenden",
+      template: "%s | Test site Couns",
     },
     description: siteConfig.description,
-    alternates: indexable ? { canonical: siteConfig.url } : undefined,
     openGraph: {
-      title: "Dermot Cox Counselling",
+      title: "Test site Couns",
       description: siteConfig.description,
-      url: indexable ? siteConfig.url : undefined,
       siteName: siteConfig.name,
       type: "website",
       locale: "en_GB",
@@ -61,7 +54,7 @@ export async function generateMetadata(): Promise<Metadata> {
         },
       ],
     },
-    robots: indexable ? { index: true, follow: true } : previewRobots,
+    robots: previewRobots,
   };
 }
 
@@ -70,45 +63,22 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": `${siteConfig.url}/#website`,
-      url: siteConfig.url,
+      "@id": "#website",
       name: siteConfig.name,
       description: siteConfig.description,
       inLanguage: "en-GB",
     },
     {
-      "@type": "Person",
-      "@id": `${siteConfig.url}/#dermot`,
-      name: "Dermot Cox",
-      url: siteConfig.url,
-      email: siteConfig.email,
-      telephone: "+447831572050",
-      jobTitle: "Psychotherapist and counsellor",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Little Hampden",
-        addressRegion: "Buckinghamshire",
-        postalCode: "HP16 9PS",
-        addressCountry: "GB",
-      },
-      hasMap: siteConfig.mapHref,
+      "@type": "Organization",
+      "@id": "#practice",
+      name: siteConfig.name,
       areaServed,
-      memberOf: [
-        {
-          "@type": "Organization",
-          name: "British Association for Counselling and Psychotherapy",
-        },
-        {
-          "@type": "Organization",
-          name: "UK Council for Psychotherapy",
-        },
-      ],
     },
     {
       "@type": "Service",
       name: "Individual therapy",
       serviceType: "Psychotherapy and counselling",
-      provider: { "@id": `${siteConfig.url}/#dermot` },
+      provider: { "@id": "#practice" },
       areaServed,
       offers: {
         "@type": "Offer",
@@ -121,7 +91,7 @@ const jsonLd = {
       "@type": "Service",
       name: "Couples therapy",
       serviceType: "Relationship psychotherapy and counselling",
-      provider: { "@id": `${siteConfig.url}/#dermot` },
+      provider: { "@id": "#practice" },
       areaServed,
       offers: {
         "@type": "Offer",
@@ -132,24 +102,11 @@ const jsonLd = {
     },
     {
       "@type": "ProfessionalService",
-      "@id": `${siteConfig.url}/#practice`,
       name: siteConfig.name,
-      url: siteConfig.url,
-      image: `${siteConfig.url}/media/garden-room.jpg`,
-      telephone: "+447831572050",
-      email: siteConfig.email,
+      image: "/media/garden-room.jpg",
       priceRange: "£75–£120",
       currenciesAccepted: "GBP",
-      address: {
-        "@type": "PostalAddress",
-        addressLocality: "Little Hampden",
-        addressRegion: "Buckinghamshire",
-        postalCode: "HP16 9PS",
-        addressCountry: "GB",
-      },
-      hasMap: siteConfig.mapHref,
       areaServed,
-      founder: { "@id": `${siteConfig.url}/#dermot` },
     },
     {
       "@type": "FAQPage",

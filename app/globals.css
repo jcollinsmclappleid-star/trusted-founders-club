@@ -40,23 +40,29 @@ img {
   height: auto;
 }
 
-img.header-logo {
-  width: auto;
-  height: 2.75rem;
+.site-wordmark {
+  display: inline-block;
+  font-family: var(--font-julius), "Julius Sans One", sans-serif;
+  letter-spacing: 0.08em;
+  text-decoration: none;
+  text-transform: uppercase;
 }
 
-#site-header[data-compact="true"] img.header-logo {
-  height: 2.25rem;
+.header-logo,
+a.header-logo {
+  color: inherit;
+  font-size: 1.05rem;
+  line-height: 1.2;
 }
 
-img.logo-mark {
-  width: auto;
-  height: 2.5rem;
+.logo-mark {
+  color: var(--color-forest);
+  font-size: 1.05rem;
+  line-height: 1.2;
 }
 
-.menu-panel img.logo-mark {
-  height: 1.85rem;
-  max-width: 8.5rem;
+.menu-panel .logo-mark {
+  font-size: 0.92rem;
 }
 
 a {

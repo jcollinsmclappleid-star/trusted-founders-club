@@ -2,7 +2,6 @@
 
 import Image from "next/image";
 import { useEffect, useId, useRef, useState } from "react";
-import { PhoneLinks } from "@/components/phone-links";
 import {
   desktopNav,
   menuItems,
@@ -180,15 +179,8 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
         className="sticky top-0 z-40 border-b border-white/10 bg-forest text-ivory"
       >
         <div className="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3 sm:px-6">
-          <a href="#top" className="shrink-0">
-            <Image
-              src="/media/logo-light.png"
-              alt="Dermot Cox Counselling"
-              width={1038}
-              height={270}
-              priority
-              className="header-logo"
-            />
+          <a href="#top" className="site-wordmark header-logo shrink-0">
+            Test site Couns
           </a>
           <nav className="ml-auto hidden items-center gap-5 lg:flex" aria-label="Page">
             {desktopNav.map((item) => {
@@ -234,13 +226,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
             className="menu-panel"
           >
             <div className="flex items-center justify-between gap-4 px-5 pt-5">
-                <Image
-                  src="/media/logo-green.png"
-                  alt=""
-                  width={1131}
-                  height={279}
-                  className="logo-mark"
-                />
+                <p className="site-wordmark logo-mark">Test site Couns</p>
                 <button
                   ref={closeButtonRef}
                   type="button"
@@ -275,24 +261,9 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       <footer className="border-t border-line bg-ivory-deep">
         <div className="mx-auto grid max-w-6xl gap-10 px-6 py-14 sm:grid-cols-[1.2fr_1fr]">
           <div>
-            <Image
-              src="/media/logo-green.png"
-              alt=""
-              width={1131}
-              height={279}
-              className="logo-mark"
-            />
+            <p className="site-wordmark logo-mark">Test site Couns</p>
             <p className="mt-4 max-w-sm text-lg leading-relaxed">
               Psychotherapy and counselling in person in {siteConfig.place}.
-            </p>
-            <p className="mt-4">
-              <PhoneLinks phoneClassName="footer-link" />
-              <span className="px-2 text-forest/50" aria-hidden="true">
-                ·
-              </span>
-              <a className="footer-link" href={`mailto:${siteConfig.email}`}>
-                {siteConfig.email}
-              </a>
             </p>
           </div>
           <nav aria-label="Page sections" className="grid grid-cols-2 gap-x-6 gap-y-2 self-end">

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "git": {
+    "deploymentEnabled": {
+      "cursor/test-site-couns-e146": false
+    }
+  },
+  "github": {
+    "silent": true
+  },
+  "ignoreCommand": "echo \"$VERCEL_GIT_COMMIT_MESSAGE\" | grep -qiF '[skip ci]' && exit 0 || exit 1"
+}

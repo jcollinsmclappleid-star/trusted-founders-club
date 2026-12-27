@@ -1,68 +1,30 @@
-# Content decisions for Dermot’s approval
+# Content decisions for Test site Couns
 
-The preview uses the public homepage as its wording. Nothing below is presented as a new verified claim. Items marked “shown” appear on the preview because they are already on the homepage. Items marked “withheld” are public somewhere else and are not on the preview.
+This file records wording choices for the counselling test site. The public name is Test site Couns. Contact details, register profile links, and the previous practice website are not published.
 
-## Shown, and still to be confirmed
+## Shown
 
-- Diplomas in Integrative Transpersonal Counselling and Psychotherapy from Re-Vision. The homepage calls the approach “therapy with a soulful perspective” and names Jung as the strongest influence. The BACP profile still says “counselling with a soulful perspective”.
-- Three years as a counsellor in the student counselling service of his local university, including the observation about parental divorce. This is past employment on the homepage. The sitemap caption still describes it as a current role.
-- Cruse bereavement training, and his sentence that he works with people experiencing intense grief and loss.
-- Garden consulting room in the Chilterns, outdoor sessions, and his former work as a marketing consultant in professional and financial services.
-- ‘Couples’ therapy, including his quotation marks, the note that not everyone is in an exclusive couple, equal attention to each person’s perspective, and his sentences on sexual identity and open relating/polyamory.
-- Registered membership of BACP and UKCP. The codes-of-ethics line has been taken off the page. The UKCP register lists him at the link now on the page.
-- The diversity sentence already on the homepage: cultural diversity, Gender Relationship and Sexual Diversity (GRSD and LGBTQIA+), and neurodiversity.
-- The short personal note about exploring non-duality with a teacher.
-- Fees published on the homepage: individual £75 for 50 minutes; ‘couples’ therapy £120 for 60 minutes; in person or online.
+- Diplomas in Integrative Transpersonal Counselling and Psychotherapy from Re-Vision.
+- Individual and ‘couples’ therapy, in person or online.
+- Fees: individual £75 for 50 minutes; ‘couples’ therapy £120 for 60 minutes.
 - A free 30-minute conversation by phone or video.
-- Phone `07831 572050` and email `dermot@dermotcox.com`.
-- “Little Hampden, close to Great Missenden in Buckinghamshire, HP16 9PS”, and the taxi note from Great Missenden station. The postcode is public. Say if it should be less prominent than the village name.
-- Weekly meetings as the usual pattern for individual therapy, with more flexibility for couples work.
+- Little Hampden, close to Great Missenden in Buckinghamshire, and the taxi note from Great Missenden station.
+- Nearby places: Little Hampden, Great Missenden, Prestwood, Amersham, Chesham, High Wycombe, Beaconsfield, Princes Risborough and Aylesbury.
 
-## Light edits, not new claims
+## Held back
 
-- The first screen now says Dermot Cox, psychotherapy and counselling, in-person work in Little Hampden near Great Missenden, individual and couples work, and online. Those facts were already on the page. Online is shown alongside visiting, at the client’s request.
-- Individual therapy and ‘couples’ therapy are each held as three open passages: who it is for, how it can help, and a few questions people ask before they begin. The published sentences stay intact. Bereavement, work related issues, and sexual identity and open relating open from the topic buttons rather than as separate blocks on the page.
-- Under each service, the common topics are equal-width buttons, one column on a phone and two columns on a wider screen. On the light ground they are forest green. On the green couples ground they stay ivory, so they can still be read. Opening one shows a short note: his own words where he has them (bereavement, work, conflict, intimacy, sexual identity and open relating), and a plain description for the other reasons people look for therapy. Each note also says how the work is held, in his published terms. A last button, Let’s discuss, is there when a difficulty does not have a label. The line above it says “If it doesn’t have a label yet.” The individual questions say the same, and invite a conversation rather than asking someone to pick a leftover category. These notes are for Dermot to approve. They are not new qualifications. Young people and telephone therapy stay off the page.
-- A few connecting sentences were added so the questions can be answered in his voice: you need not arrive with the difficulty already named; the couples work is not about deciding who is at fault; you need not arrive already agreeing; sexual identity and open relating sit inside the couples work and are not a separate service. These connecting lines are for Dermot to approve. They are not new specialisms.
-- Training and membership puts the BACP and UKCP registers first, each as a card that links to his public profile. Underneath, in one line: Diplomas in Integrative Transpersonal Counselling and Psychotherapy, Re-Vision. The codes-of-ethics line is gone.
-- The first photograph can be moved, by hand or on its own, between the woodland and the garden room. Both photographs were already on the homepage.
-- The BACP card uses his own registered-member badge from the public directory: the BACP mark, “Registered Member”, membership number 384871, and MBACP. The words “View the BACP register” are the link to his directory page. The UKCP card uses the UKCP logo and “Registered Member”, and “View the UKCP register” links to https://www.psychotherapy.org.uk/therapist/Dermot-Cox-IZuHmAAL. The directory label “Great Missenden, HP16” is not used as the room’s address.
-- The Cruse grief paragraph and the marketing-consultant sentences have moved out of About into those headings. About keeps the nature and Chilterns sentences. The earlier linking sentence in Individual therapy has been removed. No new clinical claims were written.
-- Under individual therapy, nine themes stay open: Anxiety and stress, Bereavement and loss, Depression, Relationships, Work related issues, Sexual identity and sexuality, Spirituality, Trauma, and Self-esteem. Addictions, Eating disorders, Self-harm, A change in life, and Let’s discuss sit behind See more. The notes keep his distinctive sentences. The shared promise, to give full attention and not to take sides, is said once under How we can work together. Young people and telephone therapy stay off the page.
-- The shared promise is said once, under How we can work together, rather than at the bottom of every topic. The small garden-room photograph is no longer repeated inside each note. For one person: “I will give you my full attention. I will not judge what you bring, and I will not hurry you past it.” For two: “I will listen without taking sides. Each of you will be heard, and neither of you will be hurried. There is time for the difficult thing to be said, even before it has a name.” These are promises about how he will meet people, not about an outcome. The room, outside, and the journey, and the three steps under How we can work together, are marked with small pictorial stamps in the site colours: the timber room, trees and a seat, the train, two people sitting down together, a chair in the daylight, and an open door. They are not new claims about the practice.
-- A map at the end of the page shows Little Hampden, HP16 9PS, the place and postcode already published. No street address is added. WhatsApp uses the published mobile number, beside the phone number.
-- With the garden room, a connecting line says the room is in Little Hampden, in the Chilterns, close to Great Missenden, that people can come from across Buckinghamshire and the surrounding area, and that online is there if the journey is too far. A shorter line above the map says people can come from across the county and the surrounding area. The practical question “Where do we meet?” says the same. The nine nearby places are listed with the garden room. These lines are for Dermot to approve. The page data names Buckinghamshire and the Chilterns as the area served, with the room still at Little Hampden, HP16 9PS.
-- The opening choices are individual therapy, couples therapy, and the garden room. “Prefer online? Select here” appears only with the online writing, which stays closed until that button is chosen. After the garden room, the line “A time of real difficulty can still hold the beginning of growth.” introduces the places we can meet. Under it: “There is more than one place to meet. We can sit outside, go for a walk, or use the garden room.” The photographs are his own: two people sitting in the woods (“Sit down in nature. A place to be still, among the trees.”), the burnt-orange canopy (“Go for a walk. In the countryside near the room.”), and the garden room (“The timber room in the garden.”). Under the photographs, in quotation marks, is his BACP sentence: “Being connected to nature is important to me. I live in the Chiltern Hills in Buckinghamshire. My home consulting room is in my garden, with views over fields and woods. I can work with clients outdoors in nature.” The first two sentences also remain in About. These lines are for Dermot to approve. They rest on the published outdoor sessions in the countryside near his home, and on the garden room. They are not a new place, and they are not quotations from Jung’s books. The ground behind the page, seen in the gaps as you scroll, is still the burnt-orange canopy. The first screen still moves between the woodland and the garden room. The writing itself sits after the two therapies. It uses his published line that online is for people who prefer it or live elsewhere, and that the fees are the same. A practical note says the session is by video, in a quiet corner with a door that closes. If the journey is possible, the writing encourages meeting in the garden room and links there. These connecting lines are for Dermot to approve. Telephone therapy is still not offered as a mode.
-- The enquiry form asks for a short message. The line under Message reads “A short note is enough for a first step.” It no longer asks someone not to include a detailed history. Squarespace did not say that.
-- On Get in touch, the phone number stays as a call. WhatsApp is a separate click: “Say hello on WhatsApp”, opening a message to the published mobile number with “Hello Dermot, I would like to ask about a first conversation.” already written, ready to send. The footer still offers the same link beside the number.
-- The form requires name, email and message. On Squarespace every field was optional. Phone stays optional.
-- The film no longer says that captions are unavailable. No transcript was found. A caption file is still needed before captions can be offered.
-- His sentence about recording the film now sits in quotation marks, beside the film on a wide screen: “I recorded the short video below in my home consulting room so you can get a better sense of me and my approach to therapy.” The words are unchanged.
-- Individual therapy uses the same forest ground, ivory writing and warm headings as couples therapy. The three choices under the opening paragraph are selectable cards. Hovering or arriving at one highlights it in forest green with an ember shadow. As the page is scrolled, each section and the pieces inside it rise into view. The timber room is described as a quiet place in the garden, set among the trees, with a green roof and the fields and woods beyond. These lines rest on the published garden room. They are for Dermot to approve.
-- Beside the garden room, the nearby places are Little Hampden, Great Missenden, Prestwood, Amersham, Chesham, High Wycombe, Beaconsfield, Princes Risborough and Aylesbury. One sentence covers the wider area: clients can also travel from elsewhere in Buckinghamshire and surrounding areas. The long lists of Greater London and the neighbouring shires are no longer on the page. The room stays in Little Hampden. The Canary Wharf address stays off the page.
-- Two practical questions were added, using facts already on the page: people can come from across Buckinghamshire and the surrounding area, and the published fees. They are written out on the page, and repeated in the page data, so a search engine reads the same words a person can read. No town list, and no box that stays closed. A closed box is a weak signal, and hidden place names can be treated as spam. Near the map, three short facts name Little Hampden, Buckinghamshire and the Chilterns, the surrounding area, and online sessions when the journey is too far. These lines are for Dermot to approve.
+- No phone number, email address, WhatsApp link, map pin, or postcode.
+- No links to a personal register profile or a previous practice website.
+- No membership number.
+- The enquiry form does not offer a fallback contact, and it does not send mail unless the mail variables are set. This test site leaves those variables unset.
 
-## Withheld
+## Photographs that still identify the original practitioner
 
-- Do not say the practice room is in Great Missenden. The BACP listing “Therapist – Great Missenden, HP16” is a directory label. The homepage says Little Hampden, close to Great Missenden.
-- BACP “Sessions from £60” disagrees with the homepage fees. The preview shows £75 and £120 only.
-- BACP lists young people, and telephone therapy as a way he delivers therapy. The homepage’s work with teenagers and people in their twenties is the past university role. The preview does not offer therapy for young people, and it does not add telephone sessions as a mode. The free introductory call by phone is a separate, published fact. There is no “Areas of focus” menu item.
-- The Vimeo description offers sessions at One Canada Square, Canary Wharf, London E14 5AA. Some child-page titles also say London. Neither fact is on the current homepage. London is omitted.
-- No street address, parking, step-free access, waiting room, or interior description. The room photograph is the outside of the garden room.
-- No testimonials, outcome claims, or privacy-policy page. The form says the message is emailed and is not stored in a database on this site. The BACP membership number 384871 is shown because it is printed on his public registered-member badge and in the directory URL.
-- The Squarespace form’s inbox could not be seen. `CONTACT_TO` must be confirmed before production mail. Do not assume it is already `dermot@dermotcox.com`.
+- `public/media/portrait.jpg` is a face portrait.
+- `public/media/woodland.jpg` shows two people from behind; one figure may still be recognisable.
+- `public/media/garden-room.jpg` shows the garden consulting room.
+- `public/media/video-poster.png` is a still of the original practitioner. The film is no longer embedded on the page.
 
-## Ask Dermot for
+## Indexing
 
-- Higher-resolution originals, especially the portrait (the public file is 500×750).
-- A caption file or transcript for the 102-second film, and confirmation the Vimeo film should remain the one on the page.
-- Whether the postcode should stay visible.
-- The inbox that should receive enquiries, and a From address that does not require changing existing mail DNS.
-- Whether the Canary Wharf line is historical and should stay absent.
-- A sharper favicon, if he wants one.
-
-## Preview behaviour that is not a content claim
-
-- The preview is closed to search. Google is told not to index, follow, archive, snippet, or image-index it, both in the page and in the response header. There is no canonical link and no sitemap while the site is served from any host other than dermotcox.com. Setting an environment variable does not open it. These rules lift only when the request host is the real domain.
-- If Resend is not configured, the form states that it cannot send and offers the phone and email. It does not pretend the message was delivered.
-- Server logs record status only, not the message text.
+Every host is closed to search. Pages and assets send noindex in the document and in the response header. There is no sitemap and no canonical link.
