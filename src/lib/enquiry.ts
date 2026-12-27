@@ -35,7 +35,7 @@ export function validateEnquiry(input: EnquiryInput) {
   }
 
   if (!emailPattern.test(email) || email.length > 120) {
-    errors.email = "Please add an email address Dermot can reply to.";
+    errors.email = "Please add an email address for a reply.";
   }
 
   if (phone && !phonePattern.test(phone)) {

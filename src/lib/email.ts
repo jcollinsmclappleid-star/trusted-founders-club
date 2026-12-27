@@ -51,7 +51,7 @@ export async function sendEnquiryEmail(input: EnquiryMail) {
         "",
         input.message,
         "",
-        "Sent from the Dermot Cox Counselling website enquiry form.",
+        "Sent from the Test site Couns website enquiry form.",
       ].join("\n"),
     }),
   });

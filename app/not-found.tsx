@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function NotFound() {
   return (
     <main className="mx-auto max-w-3xl px-6 py-24">
-      <p className="section-kicker">Dermot Cox Counselling</p>
+      <p className="section-kicker">Test site Couns</p>
       <h1 className="mt-3 font-display text-5xl text-forest">This page is not here</h1>
       <p className="mt-6 max-w-xl text-xl leading-relaxed">
         The counselling practice has a single page. You can return there and move between the

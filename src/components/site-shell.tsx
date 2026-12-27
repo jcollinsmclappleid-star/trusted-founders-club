@@ -2,9 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useId, useRef, useState } from "react";
-import { PhoneLinks } from "@/components/phone-links";
 import {
-  chapterLabels,
   desktopNav,
   menuItems,
   navIsCurrent,
@@ -13,14 +11,9 @@ import {
   type MenuItem,
 } from "@/lib/site";
 
-function prefersReducedMotion() {
-  return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-}
-
 export function SiteShell({ children }: { children: React.ReactNode }) {
   const [open, setOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
-  const [compact, setCompact] = useState(false);
   const [active, setActive] = useState("top");
   const menuButtonRef = useRef<HTMLButtonElement>(null);
   const closeButtonRef = useRef<HTMLButtonElement>(null);
@@ -31,7 +24,6 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
   const servicesPanelId = useId();
 
   useEffect(() => {
-    const reduce = prefersReducedMotion();
     let frame = 0;
 
     function markActive() {
@@ -64,10 +56,6 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       frame = window.requestAnimationFrame(() => {
         frame = 0;
         measure();
-        if (!reduce) {
-          const y = window.scrollY;
-          setCompact((current) => (current ? y > 24 : y > 96));
-        }
         markActive();
       });
     }
@@ -80,34 +68,6 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       window.removeEventListener("scroll", onScroll);
       window.removeEventListener("resize", onScroll);
       if (frame) window.cancelAnimationFrame(frame);
-    };
-  }, []);
-
-  useEffect(() => {
-    if (prefersReducedMotion()) return;
-    const nodes = [...document.querySelectorAll<HTMLElement>(".chapter, .reveal")];
-    for (const node of nodes) {
-      const rect = node.getBoundingClientRect();
-      if (rect.top < window.innerHeight * 0.92 && rect.bottom > 0) {
-        node.classList.add("is-in");
-      }
-    }
-    document.documentElement.classList.add("motion");
-    const pending = nodes.filter((node) => !node.classList.contains("is-in"));
-    const observer = new IntersectionObserver(
-      (entries) => {
-        for (const entry of entries) {
-          if (!entry.isIntersecting) continue;
-          entry.target.classList.add("is-in");
-          observer.unobserve(entry.target);
-        }
-      },
-      { threshold: 0.12, rootMargin: "0px 0px -8% 0px" },
-    );
-    pending.forEach((node) => observer.observe(node));
-    return () => {
-      observer.disconnect();
-      document.documentElement.classList.remove("motion");
     };
   }, []);
 
@@ -194,10 +154,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
     setOpen(false);
     const element = document.getElementById(id);
     if (!element) return;
-    element.scrollIntoView({
-      behavior: prefersReducedMotion() ? "auto" : "smooth",
-      block: "start",
-    });
+    element.scrollIntoView({ behavior: "auto", block: "start" });
     const nextUrl = `${window.location.pathname}${window.location.search}#${id}`;
     window.history.pushState(null, "", nextUrl);
     window.dispatchEvent(new HashChangeEvent("hashchange"));
@@ -219,19 +176,11 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       </div>
       <header
         id="site-header"
-        data-compact={compact ? "true" : "false"}
         className="sticky top-0 z-40 border-b border-white/10 bg-forest text-ivory"
       >
         <div className="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3 sm:px-6">
-          <a href="#top" className="shrink-0">
-            <Image
-              src="/media/logo-light.png"
-              alt="Dermot Cox Counselling"
-              width={1038}
-              height={270}
-              priority
-              className="header-logo"
-            />
+          <a href="#top" className="site-wordmark header-logo shrink-0">
+            Test site Couns
           </a>
           <nav className="ml-auto hidden items-center gap-5 lg:flex" aria-label="Page">
             {desktopNav.map((item) => {
@@ -263,11 +212,6 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
             Menu
           </button>
         </div>
-        <p className="chapter-slot" aria-hidden="true">
-          <span key={chapterLabels[active] ?? "Little Hampden"} className="chapter-label">
-            {chapterLabels[active] ?? "Little Hampden"}
-          </span>
-        </p>
       </header>
 
       {open ? (
@@ -282,13 +226,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
             className="menu-panel"
           >
             <div className="flex items-center justify-between gap-4 px-5 pt-5">
-                <Image
-                  src="/media/logo-green.png"
-                  alt=""
-                  width={1131}
-                  height={279}
-                  className="logo-mark"
-                />
+                <p className="site-wordmark logo-mark">Test site Couns</p>
                 <button
                   ref={closeButtonRef}
                   type="button"
@@ -323,24 +261,9 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       <footer className="border-t border-line bg-ivory-deep">
         <div className="mx-auto grid max-w-6xl gap-10 px-6 py-14 sm:grid-cols-[1.2fr_1fr]">
           <div>
-            <Image
-              src="/media/logo-green.png"
-              alt=""
-              width={1131}
-              height={279}
-              className="logo-mark"
-            />
+            <p className="site-wordmark logo-mark">Test site Couns</p>
             <p className="mt-4 max-w-sm text-lg leading-relaxed">
               Psychotherapy and counselling in person in {siteConfig.place}.
-            </p>
-            <p className="mt-4">
-              <PhoneLinks phoneClassName="footer-link" />
-              <span className="px-2 text-forest/50" aria-hidden="true">
-                ·
-              </span>
-              <a className="footer-link" href={`mailto:${siteConfig.email}`}>
-                {siteConfig.email}
-              </a>
             </p>
           </div>
           <nav aria-label="Page sections" className="grid grid-cols-2 gap-x-6 gap-y-2 self-end">

@@ -2,7 +2,6 @@
 
 import { FormEvent, useEffect, useState } from "react";
 import { enquiryKinds, validateEnquiry, type EnquiryKind, type FieldErrors } from "@/lib/enquiry";
-import { siteConfig } from "@/lib/site";
 
 type Status = "idle" | "sending" | "sent" | "error";
 
@@ -66,18 +65,17 @@ export function EnquiryForm() {
         setKind("general");
         setErrors({});
         setStatus("sent");
-        setNotice("Thank you. Your message has been sent. Dermot will reply by email.");
+        setNotice("Thank you. Your message has been sent.");
         return;
       }
       setStatus("error");
       setNotice(
-        body.error ||
-          `The message could not be sent. Please call ${siteConfig.phoneDisplay} or email ${siteConfig.email}.`,
+        body.error || "The message could not be sent.",
       );
     } catch {
       setStatus("error");
       setNotice(
-        `The message could not be sent. Please call ${siteConfig.phoneDisplay} or email ${siteConfig.email}.`,
+        "The message could not be sent.",
       );
     }
   }

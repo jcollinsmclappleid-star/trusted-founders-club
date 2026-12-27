@@ -1,7 +1,6 @@
 import { NextResponse } from "next/server";
 import { sendEnquiryEmail } from "@/lib/email";
 import { validateEnquiry, type EnquiryInput } from "@/lib/enquiry";
-import { siteConfig } from "@/lib/site";
 
 const hits = new Map<string, { count: number; reset: number }>();
 
@@ -72,7 +71,7 @@ export async function POST(request: Request) {
     return NextResponse.json(
       {
         ok: false,
-        error: `This preview cannot send email yet. Please call ${siteConfig.phoneDisplay} or email ${siteConfig.email}.`,
+        error: "This test site cannot send email yet.",
       },
       { status: 503 },
     );
@@ -81,7 +80,7 @@ export async function POST(request: Request) {
   return NextResponse.json(
     {
       ok: false,
-      error: `The message could not be sent. Please call ${siteConfig.phoneDisplay} or email ${siteConfig.email}.`,
+      error: "The message could not be sent.",
     },
     { status: 502 },
   );

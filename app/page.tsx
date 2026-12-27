@@ -1,13 +1,10 @@
 import Image from "next/image";
 import { EnquiryForm } from "@/components/enquiry-form";
 import { HeroSlider } from "@/components/hero-slider";
-import { IntroVideo } from "@/components/intro-video";
 import { OnlineFold } from "@/components/online-fold";
-import { PhoneLinks, WhatsAppInvite } from "@/components/phone-links";
 import { ServicePaths } from "@/components/service-paths";
 import { TopicTrail } from "@/components/topic-trail";
 import { buckinghamshireAnswer, localPlaces, widerAreaSentence } from "@/lib/areas";
-import { siteConfig } from "@/lib/site";
 import { couplesPromise, couplesTopics, individualPromise, individualTopics } from "@/lib/topics";
 
 function Alias({ id }: { id: string }) {
@@ -84,11 +81,10 @@ export default function HomePage() {
           <HeroSlider />
           <div className="hero-copy">
             <Alias id="welcome" />
-            <Alias id="dermot-cox-counselling" />
             <Alias id="psychotherapy" />
             <Alias id="counselling" />
             <h1 id="top" tabIndex={-1} className="scroll-mt-28 font-display text-forest">
-              <span className="block text-[2.55rem] leading-none sm:text-5xl lg:text-6xl">Dermot Cox</span>
+              <span className="block text-[2.55rem] leading-none sm:text-5xl lg:text-6xl">Test site Couns</span>
             </h1>
             <p className="hero-lede mt-3 max-w-xl text-ink">
               Psychotherapy and counselling in Little Hampden, near Great Missenden
@@ -115,27 +111,45 @@ export default function HomePage() {
           </p>
           <ServicePaths />
           <ul className="trust-line">
-            <li>Psychotherapist and counsellor</li>
             <li>
-              <a
-                href="https://www.bacp.co.uk/therapists/384871/dermot-cox/great-missenden-hp16?search=Dermot%20cox"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                BACP registered member 384871
+              <a href="#about">
+                <span>Psychotherapist and counsellor</span>
               </a>
             </li>
             <li>
-              <a
-                href="https://www.psychotherapy.org.uk/therapist/Dermot-Cox-IZuHmAAL"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                UKCP registered member
+              <a href="#experience">
+                <img
+                  className="trust-logo trust-logo-bacp"
+                  src="/media/bacp-mark.png"
+                  alt=""
+                  width={378}
+                  height={138}
+                />
+                <span>BACP registered member</span>
               </a>
             </li>
-            <li>Re-Vision diplomas</li>
-            <li>In person in Little Hampden</li>
+            <li>
+              <a href="#experience">
+                <img
+                  className="trust-logo trust-logo-ukcp"
+                  src="/media/ukcp-mark.svg"
+                  alt=""
+                  width={420}
+                  height={186}
+                />
+                <span>UKCP registered member</span>
+              </a>
+            </li>
+            <li>
+              <a href="#experience">
+                <span>Re-Vision diplomas</span>
+              </a>
+            </li>
+            <li>
+              <a href="#in-person">
+                <span>In person in Little Hampden</span>
+              </a>
+            </li>
           </ul>
         </section>
       </div>
@@ -148,8 +162,9 @@ export default function HomePage() {
                 src="/media/garden-room.jpg"
                 alt="The timber garden consulting room, with a green roof, among trees and fallen leaves"
                 fill
-                sizes="(min-width: 900px) 56vw, 100vw"
-                className="object-cover object-center"
+                sizes="(min-width: 1024px) 800px, 100vw"
+                className="object-cover object-[center_42%]"
+                quality={90}
               />
               <figcaption>Little Hampden</figcaption>
             </figure>
@@ -172,54 +187,15 @@ export default function HomePage() {
               </a>
               .
             </p>
+            <p className="mt-4 text-lg leading-relaxed">
+                About 5 minutes by taxi from Great Missenden station on the Chiltern line, which is
+                about 50 minutes from Marylebone.
+            </p>
             <ul className="area-towns" aria-label="Places nearby">
               {localPlaces.map((place) => (
                 <li key={place}>{place}</li>
               ))}
             </ul>
-            <div className="garden-safe">
-              <h3 className="subhead">A safe space</h3>
-              <p>
-                The work needs a safe space: somewhere you can discover how you really feel, without
-                being judged, and where each person’s perspective can be held with equal care.
-              </p>
-            </div>
-            <ol className="garden-path">
-              <li>
-                <img
-                  className="line-mark"
-                  src="/media/marks/room.png"
-                  alt=""
-                  width={256}
-                  height={256}
-                />
-                <span>The room</span>
-                A timber room in the garden, with a green roof, looking out over fields and woods.
-              </li>
-              <li>
-                <img
-                  className="line-mark"
-                  src="/media/marks/outside.png"
-                  alt=""
-                  width={256}
-                  height={256}
-                />
-                <span>Outside</span>
-                We can also have outdoor sessions in the countryside near my home.
-              </li>
-              <li>
-                <img
-                  className="line-mark"
-                  src="/media/marks/journey.png"
-                  alt=""
-                  width={256}
-                  height={256}
-                />
-                <span>The journey</span>
-                About 5 minutes by taxi from Great Missenden station on the Chiltern line, which is
-                about 50 minutes from Marylebone. The postcode is HP16 9PS.
-              </li>
-            </ol>
             <p className="mt-6 text-lg">
               <a className="text-link" href="#contact" data-enquiry="general">
                 Arrange a free first conversation
@@ -390,7 +366,7 @@ export default function HomePage() {
           <figure className="about-portrait reveal">
             <Image
               src="/media/portrait.jpg"
-              alt="Dermot Cox, photographed outdoors with autumn leaves behind him"
+              alt="Portrait photographed outdoors with autumn leaves behind"
               width={500}
               height={750}
               sizes="272px"
@@ -429,29 +405,19 @@ export default function HomePage() {
               </h3>
               <ul className="register-links">
                 <li>
-                  <a
-                    className="register-card"
-                    href="https://www.bacp.co.uk/therapists/384871/dermot-cox/great-missenden-hp16?search=Dermot%20cox"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
+                  <div className="register-card">
                     <img
-                      src="/media/bacp-member-384871.png"
-                      alt="BACP Registered Member 384871, MBACP"
-                      width={1087}
-                      height={200}
+                      src="/media/bacp-mark.png"
+                      alt="BACP, British Association for Counselling and Psychotherapy"
+                      width={378}
+                      height={138}
                       className="register-mark register-mark-bacp"
                     />
-                    <span className="register-go">View the BACP register</span>
-                  </a>
+                    <span className="register-status">Registered Member</span>
+                  </div>
                 </li>
                 <li>
-                  <a
-                    className="register-card"
-                    href="https://www.psychotherapy.org.uk/therapist/Dermot-Cox-IZuHmAAL"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
+                  <div className="register-card">
                     <span className="register-ukcp">
                       <img
                         src="/media/ukcp-logo.svg"
@@ -462,8 +428,7 @@ export default function HomePage() {
                       />
                       <span className="register-status">Registered Member</span>
                     </span>
-                    <span className="register-go">View the UKCP register</span>
-                  </a>
+                  </div>
                 </li>
               </ul>
               <ul className="training-list">
@@ -480,17 +445,6 @@ export default function HomePage() {
                 Arrange a free first conversation
               </a>
             </p>
-            <div className="about-film">
-              <blockquote className="film-quote">
-                <p>
-                  “I recorded the short video below in my home consulting room so you can get a
-                  better sense of me and my approach to therapy.”
-                </p>
-              </blockquote>
-              <div className="film-stage">
-                <IntroVideo />
-              </div>
-            </div>
           </div>
         </div>
       </section>
@@ -685,15 +639,6 @@ export default function HomePage() {
               I offer a free 30-minute discussion by phone or video call if you’d like to meet me
               and discuss working together.
             </p>
-            <p className="mt-8 text-2xl">
-              <PhoneLinks phoneClassName="contact-link" whatsapp={false} />
-            </p>
-            <WhatsAppInvite />
-            <p className="mt-2 text-xl">
-              <a className="contact-link" href={`mailto:${siteConfig.email}`}>
-                {siteConfig.email}
-              </a>
-            </p>
             <p className="mt-8 max-w-xs text-lg leading-relaxed text-ivory/85">
               Little Hampden, close to Great Missenden, Buckinghamshire.
             </p>
@@ -701,7 +646,7 @@ export default function HomePage() {
           <div className="contact-form">
             <EnquiryForm />
             <p className="mt-2 max-w-xl text-base text-ink/75">
-              Your message is sent by email. It is not stored in a database on this site.
+              This test site does not publish contact details. The form does not store messages in a database.
             </p>
           </div>
         </div>
@@ -717,8 +662,7 @@ export default function HomePage() {
             Little Hampden
           </h2>
           <p className="mt-4 max-w-3xl text-xl leading-relaxed">
-            Psychotherapy and counselling in Little Hampden, Buckinghamshire. The postcode is HP16
-            9PS.
+            Psychotherapy and counselling in Little Hampden, Buckinghamshire.
           </p>
           <dl className="map-facts">
             <div>
@@ -739,19 +683,6 @@ export default function HomePage() {
               <dd>When the journey is too far, sessions can be online, for the same fees.</dd>
             </div>
           </dl>
-          <div className="map-frame">
-            <iframe
-              title="Map of Little Hampden, near Great Missenden"
-              src={siteConfig.mapEmbed}
-              loading="lazy"
-              referrerPolicy="no-referrer-when-downgrade"
-            />
-          </div>
-          <p className="mt-4 text-lg">
-            <a className="text-link" href={siteConfig.mapHref} target="_blank" rel="noopener noreferrer">
-              Open this place in Google Maps
-            </a>
-          </p>
         </div>
       </section>
     </main>

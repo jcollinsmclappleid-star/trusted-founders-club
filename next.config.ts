@@ -1,5 +1,7 @@
 import type { NextConfig } from "next";
 
+const robotsTag = "noindex, nofollow, noarchive, nosnippet, noimageindex";
+
 const nextConfig: NextConfig = {
   turbopack: {
     root: process.cwd(),
@@ -7,15 +9,20 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
-        source: "/:path*",
-        missing: [
-          { type: "host", value: "www.dermotcox.com" },
-          { type: "host", value: "dermotcox.com" },
-        ],
+        source: "/",
         headers: [
           {
             key: "X-Robots-Tag",
-            value: "noindex, nofollow, noarchive, nosnippet, noimageindex",
+            value: robotsTag,
+          },
+        ],
+      },
+      {
+        source: "/:path*",
+        headers: [
+          {
+            key: "X-Robots-Tag",
+            value: robotsTag,
           },
         ],
       },
